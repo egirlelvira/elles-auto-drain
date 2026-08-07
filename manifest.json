@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Elles Auto Drain",
+  "description": "Automates gifting on https://throne.com/sendmore — start lowest price and increase slowly. Use only on pages/accounts you own.",
+  "version": "1.0.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Elles Auto Drain"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://throne.com/sendmore*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://throne.com/sendmore*"],
+      "js": ["content_script.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

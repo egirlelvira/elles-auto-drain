@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Elles Auto Drain</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="card">
+      <h1>Elles Auto Drain</h1>
+
+      <label>Interval between purchases (ms)
+        <input id="interval" type="number" min="1000" step="500" value="5000" />
+      </label>
+
+      <label>Max gifts
+        <input id="maxGifts" type="number" min="1" max="50" value="10" />
+      </label>
+
+      <label>Gift item selector
+        <input id="giftSelector" type="text" value=".gift-item" />
+      </label>
+
+      <label>Price selector (inside gift item)
+        <input id="priceSelector" type="text" value=".price" />
+      </label>
+
+      <label>Buy button selector (inside gift item)
+        <input id="buySelector" type="text" value=".buy-btn" />
+      </label>
+
+      <label>Decline/error indicator selector
+        <input id="declineSelector" type="text" value=".card-error" />
+      </label>
+
+      <div class="buttons">
+        <button id="start">Start</button>
+        <button id="stop" disabled>Stop</button>
+      </div>
+
+      <div id="status" class="status">Idle</div>
+      <div class="note">Make sure you're logged in & authorized to use this page. Use responsibly.</div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
